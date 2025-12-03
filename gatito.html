@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensaje especial</title>
+
+    <style>
+        body {
+            background: #ffeaf4;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            display: inline-block;
+            max-width: 400px;
+        }
+
+        img {
+            width: 200px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #ff5f9e;
+            margin-top: 15px;
+        }
+
+        button {
+            padding: 12px 20px;
+            margin: 10px;
+            font-size: 16px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        #yes {
+            background: #ff82b2;
+            color: white;
+        }
+
+        #no {
+            background: #ddd;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <img src="https://i.imgur.com/O7p1i7I.png" alt="Gatito">
+        <h2>El gatito tiene un mensaje especial para ti... ¿Lo aceptas?</h2>
+
+        <button id="yes">Sí 💗</button>
+        <button id="no">No 😿</button>
+    </div>
+
+    <script>
+        document.getElementById("yes").onclick = function() {
+            alert("¡Sabía que dirías que sí! 💖🐱✨");
+        };
+
+        document.getElementById("no").onclick = function() {
+            alert("Oh... el gatito está triste 😿");
+        };
+    </script>
+
+</body>
+</html>
